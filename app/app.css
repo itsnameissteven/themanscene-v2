@@ -105,6 +105,11 @@
   --color-khaki: #BAA898;
   --color-sky: #BFD7EA;
 }
+@layer base {
+  * {
+    @apply tracking-wider;
+  }
+}
 
 html,
 body {
@@ -116,9 +121,17 @@ body {
 }
 
 h1 {
-  @apply text-4xl font-bold;
+  @apply text-5xl font-bold mb-4
 }
 
 h2 {
-  @apply text-3xl;
+  @apply text-3xl font-bold mb-3;
+}
+
+h3 {
+  @apply text-2xl font-bold mb-3;
+}
+
+p {
+  @apply text-xl mb-3/* leading-relaxed */;
 }
