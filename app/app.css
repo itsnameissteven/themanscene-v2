@@ -1,113 +1,133 @@
 @import "tailwindcss";
 
 @font-face {
-  font-family: 'Bonkus';
-  src: url('/fonts/Bonkus-Thin.woff2') format('woff2');
+  font-family: "Bonkus";
+  src: url("/fonts/Bonkus-Thin.woff2") format("woff2");
   font-weight: 100;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Bonkus';
-  src: url('/fonts/Bonkus-ThinItalic.woff2') format('woff2');
+  font-family: "Bonkus";
+  src: url("/fonts/Bonkus-ThinItalic.woff2") format("woff2");
   font-weight: 100;
   font-style: italic;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Bonkus';
-  src: url('/fonts/Bonkus-Light.woff2') format('woff2');
+  font-family: "Bonkus";
+  src: url("/fonts/Bonkus-Light.woff2") format("woff2");
   font-weight: 300;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Bonkus';
-  src: url('/fonts/Bonkus-LightItalic.woff2') format('woff2');
+  font-family: "Bonkus";
+  src: url("/fonts/Bonkus-LightItalic.woff2") format("woff2");
   font-weight: 300;
   font-style: italic;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Bonkus';
-  src: url('/fonts/Bonkus-Regular.woff2') format('woff2');
+  font-family: "Bonkus";
+  src: url("/fonts/Bonkus-Regular.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Bonkus';
-  src: url('/fonts/Bonkus-RegularItalic.woff2') format('woff2');
+  font-family: "Bonkus";
+  src: url("/fonts/Bonkus-RegularItalic.woff2") format("woff2");
   font-weight: 400;
   font-style: italic;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Bonkus';
-  src: url('/fonts/Bonkus-Medium.woff2') format('woff2');
+  font-family: "Bonkus";
+  src: url("/fonts/Bonkus-Medium.woff2") format("woff2");
   font-weight: 500;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Bonkus';
-  src: url('/fonts/Bonkus-MediumItalic.woff2') format('woff2');
+  font-family: "Bonkus";
+  src: url("/fonts/Bonkus-MediumItalic.woff2") format("woff2");
   font-weight: 500;
   font-style: italic;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Bonkus';
-  src: url('/fonts/Bonkus-Bold.woff2') format('woff2');
+  font-family: "Bonkus";
+  src: url("/fonts/Bonkus-Bold.woff2") format("woff2");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Bonkus';
-  src: url('/fonts/Bonkus-BoldItalic.woff2') format('woff2');
+  font-family: "Bonkus";
+  src: url("/fonts/Bonkus-BoldItalic.woff2") format("woff2");
   font-weight: 700;
   font-style: italic;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Bonkus';
-  src: url('/fonts/Bonkus-Black.woff2') format('woff2');
+  font-family: "Bonkus";
+  src: url("/fonts/Bonkus-Black.woff2") format("woff2");
   font-weight: 900;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Bonkus';
-  src: url('/fonts/Bonkus-BlackItalic.woff2') format('woff2');
+  font-family: "Bonkus";
+  src: url("/fonts/Bonkus-BlackItalic.woff2") format("woff2");
   font-weight: 900;
   font-style: italic;
   font-display: swap;
 }
 
 @theme {
-  --font-sans: "Bonkus", ui-sans-serif, system-ui, sans-serif,
-    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-sans: "Outfit", sans-serif;
+  --font-bonkus: "Bonkus", sans-serif;
   --color-black: #000;
   --color-teal: #839788;
-  --color-champagne: #EEE0CB;
-  --color-khaki: #BAA898;
-  --color-sky: #BFD7EA;
+  --color-champagne: #eee0cb;
+  /* --color-champagne: #f9f5ee; */
+  /* --color-champagne: #f7f0e5; */
+  --color-khaki: #baa898;
+  --color-sky: #bfd7ea;
 }
 @layer base {
-  * {
-    @apply tracking-wider;
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-bonkus font-black;
+  }
+  h1 {
+    @apply text-7xl mb-4;
+  }
+
+  h2 {
+    @apply text-5xl mb-3;
+  }
+
+  h3 {
+    @apply text-3xl mb-3;
+  }
+
+  p {
+    @apply text-xl mb-3/* leading-relaxed */;
   }
 }
 
@@ -118,20 +138,4 @@ body {
     @apply dark:bg-black dark:text-champagne;
     color-scheme: dark;
   }
-}
-
-h1 {
-  @apply text-5xl font-bold mb-4
-}
-
-h2 {
-  @apply text-3xl font-bold mb-3;
-}
-
-h3 {
-  @apply text-2xl font-bold mb-3;
-}
-
-p {
-  @apply text-xl mb-3/* leading-relaxed */;
 }
